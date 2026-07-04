@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Nisarga 👋
 
-<!--
-**Nisarga-Nisha08/Nisarga-Nisha08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Engineering Student
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Java
+- Data Structures & Algorithms (Starting)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 Knowledge
+- Basic Java
+- Basic Python
+- HTML
+- CSS
+
+## 🚀 Projects
+- Mini CRM
+- Intelligent News Aggregation Platform
+- Portfolio Website
+- Sri Lakshmi Bakery Website
+
+## 🎯 Goal
+To become a skilled Java Full Stack Developer by continuously learning, building projects, and improving my problem-solving skills.
+
+## 📫 Connect with Me
+- Portfolio: https://Nisarga-Nisha08.github.io/portfolio-website
+- GitHub: https://github.com/Nisarga-Nisha08
