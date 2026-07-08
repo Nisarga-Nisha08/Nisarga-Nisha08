@@ -4,7 +4,8 @@
 
 ## 🌱 Currently Learning
 - Java
-- Data Structures & Algorithms 
+- Data Structures & Algorithms
+- python
 - Git & GitHub
 
 ## 💡 Knowledge
